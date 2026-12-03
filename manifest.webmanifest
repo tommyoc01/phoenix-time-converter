@@ -2,7 +2,7 @@
   "name": "Phoenix Time Converter",
   "short_name": "Phx Time",
   "description": "Phoenix-first time zone converter for scheduling across cities.",
-  "id": "./",
+  "id": "/phoenix-time-converter/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
